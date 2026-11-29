@@ -42,5 +42,8 @@
     "start": "vite --open",
     "test": "npm run lint && vitest run"
   },
-  "type": "module"
+  "type": "module",
+  "allowScripts": {
+    "fsevents": false
+  }
 }
